@@ -65,11 +65,17 @@
         },
         {
           "title": "EDGE: The emergence of the plateau and scatter in the Stellar Mass-Metallicity Relation",
-          "citation": "Charturvedi et al., 2026, MNRAS, in press",
-          "date": "2026-11-23",
-          "draft": true,
-          "go_live": "2026-12-31T09:00:00Z",
-          "summary": "At low masses galaxies depart from the stellar mass-metallicity relation, forming a flattened \"plateau\". Exploring this plateau in the high resolution EDGE zoom-in simulations of dwarf galaxies shows that this plateau and its scatter emerges from early dwarf galaxy formation processes, driven by infall into a larger host or by reionisation."
+          "citation": "Charturvedi et al., 2027, MNRAS, 554(2)",
+          "date": "2026-12-11",
+          "draft": false,
+          "go_live": "2026-12-17T08:00:00Z",
+          "summary": "At low masses galaxies depart from the stellar mass-metallicity relation, forming a flattened \"plateau\". Exploring this plateau in the high resolution EDGE zoom-in simulations of dwarf galaxies shows that this plateau and its scatter emerges from early dwarf galaxy formation processes, driven by infall into a larger host or by reionisation.",
+          "links": [
+            {
+              "type": "journal",
+              "href": "https://doi.org/10.1093/mnras/stag2182"
+            }
+          ]
         }
       ]
     },

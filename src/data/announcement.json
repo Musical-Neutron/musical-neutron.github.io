@@ -1,6 +1,8 @@
 {
-  "enabled": false,
-  "badgeText": "NEW",
-  "text": "Website updated",
-  "expiresAt": "2026-10-24T23:00:00Z"
+  "enabled": true,
+  "badgeText": "PAPER",
+  "text": "The emergence of the plateau and scatter in the Stellar Mass-Metallicity Relation",
+  "link": "/research#galaxy-environment",
+  "startsAt": "2026-12-17T08:00:00Z",
+  "expiresAt": "2026-12-24T23:59:00Z"
 }
