@@ -10,6 +10,8 @@ interface PaperLink {
 }
 
 interface Paper {
+  // Anchor for linking to the paper, e.g. /research#newton2025 (set in src/data/research.js)
+  id: string;
   // Paper title; may contain simple HTML such as <i>L</i><sup>*</sup>
   title: string;
   // Short reference, e.g. "Newton et al., 2025, MNRAS, 542(2), 591-607"
@@ -33,7 +35,8 @@ const iconClassForType = (type?: string) => {
   switch (type) {
     case 'arxiv':
       return 'ai ai-arxiv';
-    case 'ads':
+    case 'scix':
+      // Academicons has no SciX icon yet, so the ADS one (SciX's predecessor) stands in.
       return 'ai ai-ads';
     case 'zenodo':
       return 'ai ai-zotero';
@@ -95,7 +98,7 @@ const sortedPapers = papers.slice().sort((a, b) => {
     <div class="grid gap-6 md:grid-cols-2 md:grid-flow-row">
       {
         sortedPapers.map((paper) => (
-          <div class="border-l-4 border-primary pl-4">
+          <div id={paper.id} class="border-l-4 border-primary pl-4 scroll-mt-24">
             <h3 class="text-lg font-semibold leading-snug mb-1" set:html={paper.title} />
             {paper.citation && <p class="text-xs text-muted mb-2">{paper.citation}</p>}
             <p class="text-sm text-muted mb-2">{paper.summary}</p>
