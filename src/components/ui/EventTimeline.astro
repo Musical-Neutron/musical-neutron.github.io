@@ -37,14 +37,14 @@ const timelineItems = items.map((item) => ({ ...item, writeup_link: writeupLink(
 const categoryBadgeStyles: Record<string, string> = {
   conference: 'bg-slate-100 text-slate-600 dark:bg-slate-700 dark:text-slate-200',
   outreach: 'bg-(--aw-color-bg-page-dark) text-default dark:bg-green-900 dark:text-green-300',
-  paper: 'bg-red-100 text-red-700 dark:bg-red-900 dark:text-red-300',
+  publication: 'bg-red-100 text-red-700 dark:bg-red-900 dark:text-red-300',
   seminar: 'bg-amber-100 text-amber-800 dark:bg-amber-900 dark:text-amber-200',
   milestone: 'bg-blue-100 text-blue-700 dark:bg-blue-900 dark:text-blue-300',
 };
 const categoryLabels: Record<string, string> = {
   conference: 'Conference',
   outreach: 'Outreach',
-  paper: 'Paper',
+  publication: 'Publication',
   seminar: 'Seminar',
   milestone: 'Milestone',
 };
@@ -160,11 +160,14 @@ const categoryLabels: Record<string, string> = {
             {/* The event's own web page and/or a news post about it */}
             {(info_link || writeup_link) && (
               <p class="mt-2 rich-text flex flex-wrap gap-x-6">
-                {info_link && (
-                  <a href={info_link} target="_blank" rel="noopener noreferrer">
-                    More information
-                  </a>
-                )}
+                {info_link &&
+                  (info_link.startsWith('/') ? (
+                    <a href={info_link}>More information</a>
+                  ) : (
+                    <a href={info_link} target="_blank" rel="noopener noreferrer">
+                      More information
+                    </a>
+                  ))}
                 {writeup_link && <a href={writeup_link}>Read the write-up</a>}
               </p>
             )}

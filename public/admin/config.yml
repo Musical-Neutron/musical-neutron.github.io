@@ -53,6 +53,7 @@ collections:
                   - { label: Seminar, value: seminar }
                   - { label: Outreach, value: outreach }
                   - { label: Milestone, value: milestone }
+                  - { label: Publication, value: publication }
               - name: eventID
                 label: Link name
                 widget: string
@@ -757,6 +758,12 @@ collections:
                 value_type: int
                 required: false
                 min: 0
+              - name: go_live
+                label: Go live
+                widget: datetime
+                required: false
+                output_utc: true
+                hint: "Optional. The event stays off the site (the Outreach page, home-page banner and RSS feed) until this time, e.g. for an embargoed paper. The site rebuilds every few hours, so it appears at the first rebuild after this time, never before."
       - name: research
         label: Research
         file: src/data/research.json
