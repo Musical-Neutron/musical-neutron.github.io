@@ -6,7 +6,7 @@ import data from "./research.json";
 const linkLabels = {
   journal: "Journal",
   arxiv: "arXiv",
-  ads: "ADS",
+  scix: "SciX",
   zenodo: "Zenodo",
   github: "GitHub",
 };
@@ -46,9 +46,10 @@ export const researchTopics = data.topics.filter(isLive).map((topic) => ({
       paper.paperID || slugify(`${paper.date ?? ""}-${paper.title}`),
       topic.id,
     ),
-    links: (paper.links ?? []).map((link) => ({
-      ...link,
-      label: link.label || linkLabels[link.type] || "Link",
-    })),
+    links: (paper.links ?? []).map((link) => {
+      // ADS became SciX in 2026; links saved with the old type are treated as SciX ones.
+      const type = link.type === "ads" ? "scix" : link.type;
+      return { ...link, type, label: link.label || linkLabels[type] || "Link" };
+    }),
   })),
 }));

@@ -30,7 +30,8 @@ const iconClassForType = (type?: string) => {
   switch (type) {
     case 'arxiv':
       return 'ai ai-arxiv';
-    case 'ads':
+    case 'scix':
+      // Academicons has no SciX icon yet, so the ADS one (SciX's predecessor) stands in.
       return 'ai ai-ads';
     case 'zenodo':
       return 'ai ai-zotero';

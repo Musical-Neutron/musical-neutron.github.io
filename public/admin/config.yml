@@ -873,7 +873,7 @@ collections:
                         options:
                           - { label: "Journal", value: journal }
                           - { label: "arXiv", value: arxiv }
-                          - { label: "ADS", value: ads }
+                          - { label: "SciX", value: scix }
                           - { label: "Zenodo", value: zenodo }
                           - { label: "GitHub", value: github }
                           - { label: "Other", value: other }
