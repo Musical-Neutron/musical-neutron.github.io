@@ -29,8 +29,8 @@
               "href": "https://arxiv.org/abs/2409.04516"
             },
             {
-              "type": "scix",
-              "href": "https://scixplorer.org/abs/2025MNRAS.542..591N/abstract"
+              "type": "ads",
+              "href": "https://ui.adsabs.harvard.edu/abs/2025MNRAS.542..591N/abstract"
             },
             {
               "type": "zenodo",
@@ -58,18 +58,24 @@
               "href": "https://arxiv.org/abs/2409.09226"
             },
             {
-              "type": "scix",
-              "href": "https://scixplorer.org/abs/2025A%26A...700A..65H/abstract"
+              "type": "ads",
+              "href": "https://ui.adsabs.harvard.edu/abs/2025A%26A...700A..65H/abstract"
             }
           ]
         },
         {
           "title": "EDGE: The emergence of the plateau and scatter in the Stellar Mass-Metallicity Relation",
-          "citation": "Charturvedi et al., 2026, MNRAS, in press",
-          "date": "2026-11-23",
-          "draft": true,
-          "go_live": "2026-12-31T09:00:00Z",
-          "summary": "At low masses galaxies depart from the stellar mass-metallicity relation, forming a flattened \"plateau\". Exploring this plateau in the high resolution EDGE zoom-in simulations of dwarf galaxies shows that this plateau and its scatter emerges from early dwarf galaxy formation processes, driven by infall into a larger host or by reionisation."
+          "citation": "Charturvedi et al., 2027, MNRAS, 554(2)",
+          "date": "2026-12-11",
+          "draft": false,
+          "go_live": "2026-12-17T08:00:00Z",
+          "summary": "At low masses galaxies depart from the stellar mass-metallicity relation, forming a flattened \"plateau\". Exploring this plateau in the high resolution EDGE zoom-in simulations of dwarf galaxies shows that this plateau and its scatter emerges from early dwarf galaxy formation processes, driven by infall into a larger host or by reionisation.",
+          "links": [
+            {
+              "type": "journal",
+              "href": "https://doi.org/10.1093/mnras/stag2182"
+            }
+          ]
         }
       ]
     },
@@ -96,8 +102,8 @@
               "href": "https://arxiv.org/abs/2408.16042"
             },
             {
-              "type": "scix",
-              "href": "https://scixplorer.org/abs/2025MNRAS.541.3713N/abstract"
+              "type": "ads",
+              "href": "https://ui.adsabs.harvard.edu/abs/2025MNRAS.541.3713N/abstract"
             }
           ]
         },
@@ -117,8 +123,8 @@
               "href": "https://arxiv.org/abs/2011.08865"
             },
             {
-              "type": "scix",
-              "href": "https://scixplorer.org/abs/2020arXiv201108865N/abstract"
+              "type": "ads",
+              "href": "https://ui.adsabs.harvard.edu/abs/2020arXiv201108865N/abstract"
             }
           ]
         },
@@ -138,8 +144,8 @@
               "href": "https://arxiv.org/abs/2010.13802"
             },
             {
-              "type": "scix",
-              "href": "https://scixplorer.org/abs/2020arXiv201013802E/abstract"
+              "type": "ads",
+              "href": "https://ui.adsabs.harvard.edu/abs/2020arXiv201013802E/abstract"
             }
           ]
         },
@@ -175,8 +181,8 @@
               "href": "https://arxiv.org/abs/2209.07234"
             },
             {
-              "type": "scix",
-              "href": "https://scixplorer.org/abs/2023PDU....4201328O/abstract"
+              "type": "ads",
+              "href": "https://ui.adsabs.harvard.edu/abs/2023PDU....4201328O/abstract"
             }
           ]
         },
@@ -196,8 +202,8 @@
               "href": "https://arxiv.org/abs/2104.11242"
             },
             {
-              "type": "scix",
-              "href": "https://scixplorer.org/abs/2021arXiv210411242N/abstract"
+              "type": "ads",
+              "href": "https://ui.adsabs.harvard.edu/abs/2021arXiv210411242N/abstract"
             },
             {
               "type": "zenodo",
@@ -221,8 +227,8 @@
               "href": "https://arxiv.org/abs/2212.05066"
             },
             {
-              "type": "scix",
-              "href": "https://scixplorer.org/abs/2022arXiv221205066N/abstract"
+              "type": "ads",
+              "href": "https://ui.adsabs.harvard.edu/abs/2022arXiv221205066N/abstract"
             },
             {
               "type": "zenodo",
@@ -260,8 +266,8 @@
               "href": "https://arxiv.org/abs/1708.04247"
             },
             {
-              "type": "scix",
-              "href": "https://scixplorer.org/abs/2018MNRAS.479.2853N/abstract"
+              "type": "ads",
+              "href": "https://ui.adsabs.harvard.edu/abs/2018MNRAS.479.2853N/abstract"
             },
             {
               "type": "zenodo",
@@ -285,8 +291,8 @@
               "href": "https://arxiv.org/abs/2104.03322"
             },
             {
-              "type": "scix",
-              "href": "https://scixplorer.org/abs/2021MNRAS.507.4826L/abstract"
+              "type": "ads",
+              "href": "https://ui.adsabs.harvard.edu/abs/2021MNRAS.507.4826L/abstract"
             }
           ]
         }
