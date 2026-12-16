@@ -832,6 +832,11 @@ collections:
                     label: Title
                     widget: string
                     hint: "For italics or superscripts use <i>…</i> and <sup>…</sup>, e.g. <i>L</i><sup>*</sup>."
+                  - name: paperID
+                    label: Link name
+                    widget: string
+                    required: false
+                    hint: 'Optional. Every paper can already be linked to, as /research#<date>-<title>; a name here replaces that, e.g. "newton2025" for /research#newton2025, and keeps working if the title changes.'
                   - name: citation
                     label: Citation
                     widget: string
